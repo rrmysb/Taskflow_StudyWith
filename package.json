@@ -1,0 +1,21 @@
+{
+  "name": "studywith-backend",
+  "version": "1.0.0",
+  "description": "StudyWith Node.js ve Express.js REST API Projesi",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "expressjs",
+    "rest-api",
+    "studywith"
+  ],
+  "author": "Rumeysa Baltaci",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

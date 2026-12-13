@@ -1,0 +1,296 @@
+[
+  {
+    "id": 2,
+    "studentId": "9897",
+    "classId": 2605,
+    "examName": "Genel Deneme 2",
+    "examType": "KPSS_LISANS",
+    "courseName": "Genel",
+    "durationMinutes": 125,
+    "examDate": "2026-12-08T09:30:00.000Z",
+    "correctCount": 88,
+    "wrongCount": 16,
+    "blankCount": 16,
+    "net": 0,
+    "score": null,
+    "subjects": [
+      {
+        "courseName": "Türkçe",
+        "correctCount": 25,
+        "wrongCount": 3,
+        "blankCount": 2,
+        "net": 24.25
+      },
+      {
+        "courseName": "Matematik",
+        "correctCount": 22,
+        "wrongCount": 4,
+        "blankCount": 4,
+        "net": 21
+      },
+      {
+        "courseName": "Tarih",
+        "correctCount": 19,
+        "wrongCount": 4,
+        "blankCount": 4,
+        "net": 18
+      },
+      {
+        "courseName": "Coğrafya",
+        "correctCount": 12,
+        "wrongCount": 3,
+        "blankCount": 3,
+        "net": 11.25
+      },
+      {
+        "courseName": "Vatandaşlık",
+        "correctCount": 6,
+        "wrongCount": 1,
+        "blankCount": 2,
+        "net": 5.75
+      },
+      {
+        "courseName": "Güncel Bilgiler",
+        "correctCount": 4,
+        "wrongCount": 1,
+        "blankCount": 1,
+        "net": 3.75
+      }
+    ],
+    "notes": "",
+    "createdAt": "2026-12-11T23:16:54.367Z",
+    "updatedAt": "2026-12-11T23:33:26.201Z"
+  },
+  {
+    "id": 3,
+    "studentId": "9897",
+    "classId": 2605,
+    "examName": "Matematik Branş Denemesi 1",
+    "examType": "KPSS_LISANS",
+    "courseName": "Matematik",
+    "durationMinutes": 45,
+    "examDate": "2026-12-09T14:00:00.000Z",
+    "correctCount": 21,
+    "wrongCount": 5,
+    "blankCount": 4,
+    "net": 0,
+    "score": null,
+    "subjects": [
+      {
+        "courseName": "Matematik",
+        "correctCount": 21,
+        "wrongCount": 5,
+        "blankCount": 4,
+        "net": 19.75
+      }
+    ],
+    "notes": "",
+    "createdAt": "2026-12-11T23:17:01.888Z",
+    "updatedAt": "2026-12-11T23:33:28.982Z"
+  },
+  {
+    "id": 4,
+    "studentId": "9897",
+    "classId": 2605,
+    "examName": "Türkçe Branş Denemesi 1",
+    "examType": "KPSS_LISANS",
+    "courseName": "Türkçe",
+    "durationMinutes": 40,
+    "examDate": "2026-12-11T16:00:00.000Z",
+    "correctCount": 24,
+    "wrongCount": 4,
+    "blankCount": 2,
+    "net": 0,
+    "score": null,
+    "subjects": [
+      {
+        "courseName": "Türkçe",
+        "correctCount": 24,
+        "wrongCount": 4,
+        "blankCount": 2,
+        "net": 23
+      }
+    ],
+    "notes": "",
+    "createdAt": "2026-12-11T23:17:12.619Z",
+    "updatedAt": "2026-12-11T23:33:31.884Z"
+  },
+  {
+    "id": 5,
+    "studentId": "8483",
+    "classId": 2605,
+    "examName": "Genel Deneme 1",
+    "examType": "KPSS_LISANS",
+    "courseName": "Genel",
+    "durationMinutes": 130,
+    "examDate": "2026-12-04T09:00:00.000Z",
+    "correctCount": 85,
+    "wrongCount": 15,
+    "blankCount": 20,
+    "net": 0,
+    "score": null,
+    "subjects": [
+      {
+        "courseName": "Türkçe",
+        "correctCount": 24,
+        "wrongCount": 4,
+        "blankCount": 2,
+        "net": 23
+      },
+      {
+        "courseName": "Matematik",
+        "correctCount": 21,
+        "wrongCount": 4,
+        "blankCount": 5,
+        "net": 20
+      },
+      {
+        "courseName": "Tarih",
+        "correctCount": 19,
+        "wrongCount": 3,
+        "blankCount": 5,
+        "net": 18.25
+      },
+      {
+        "courseName": "Coğrafya",
+        "correctCount": 12,
+        "wrongCount": 2,
+        "blankCount": 4,
+        "net": 11.5
+      },
+      {
+        "courseName": "Vatandaşlık",
+        "correctCount": 5,
+        "wrongCount": 1,
+        "blankCount": 3,
+        "net": 4.75
+      },
+      {
+        "courseName": "Güncel Bilgiler",
+        "correctCount": 4,
+        "wrongCount": 1,
+        "blankCount": 1,
+        "net": 3.75
+      }
+    ],
+    "notes": "",
+    "createdAt": "2026-12-11T23:17:19.868Z",
+    "updatedAt": "2026-12-11T23:33:34.360Z"
+  },
+  {
+    "id": 6,
+    "studentId": "8483",
+    "classId": 2605,
+    "examName": "Genel Deneme 2",
+    "examType": "KPSS_LISANS",
+    "courseName": "Genel",
+    "durationMinutes": 120,
+    "examDate": "2026-12-08T09:30:00.000Z",
+    "correctCount": 91,
+    "wrongCount": 13,
+    "blankCount": 16,
+    "net": 0,
+    "score": null,
+    "subjects": [
+      {
+        "courseName": "Türkçe",
+        "correctCount": 26,
+        "wrongCount": 2,
+        "blankCount": 2,
+        "net": 25.5
+      },
+      {
+        "courseName": "Matematik",
+        "correctCount": 23,
+        "wrongCount": 3,
+        "blankCount": 4,
+        "net": 22.25
+      },
+      {
+        "courseName": "Tarih",
+        "correctCount": 20,
+        "wrongCount": 4,
+        "blankCount": 3,
+        "net": 19
+      },
+      {
+        "courseName": "Coğrafya",
+        "correctCount": 12,
+        "wrongCount": 2,
+        "blankCount": 4,
+        "net": 11.5
+      },
+      {
+        "courseName": "Vatandaşlık",
+        "correctCount": 6,
+        "wrongCount": 1,
+        "blankCount": 2,
+        "net": 5.75
+      },
+      {
+        "courseName": "Güncel Bilgiler",
+        "correctCount": 4,
+        "wrongCount": 1,
+        "blankCount": 1,
+        "net": 3.75
+      }
+    ],
+    "notes": "",
+    "createdAt": "2026-12-11T23:17:26.224Z",
+    "updatedAt": "2026-12-11T23:33:38.282Z"
+  },
+  {
+    "id": 7,
+    "studentId": "8483",
+    "classId": 2605,
+    "examName": "Matematik Branş Denemesi 1",
+    "examType": "KPSS_LISANS",
+    "courseName": "Matematik",
+    "durationMinutes": 42,
+    "examDate": "2026-12-09T14:00:00.000Z",
+    "correctCount": 23,
+    "wrongCount": 3,
+    "blankCount": 4,
+    "net": 0,
+    "score": null,
+    "subjects": [
+      {
+        "courseName": "Matematik",
+        "correctCount": 23,
+        "wrongCount": 3,
+        "blankCount": 4,
+        "net": 22.25
+      }
+    ],
+    "notes": "",
+    "createdAt": "2026-12-11T23:17:32.924Z",
+    "updatedAt": "2026-12-11T23:33:41.067Z"
+  },
+  {
+    "id": 8,
+    "studentId": "8483",
+    "classId": 2605,
+    "examName": "Türkçe Branş Denemesi 1",
+    "examType": "KPSS_LISANS",
+    "courseName": "Türkçe",
+    "durationMinutes": 38,
+    "examDate": "2026-12-11T16:00:00.000Z",
+    "correctCount": 25,
+    "wrongCount": 3,
+    "blankCount": 2,
+    "net": 0,
+    "score": null,
+    "subjects": [
+      {
+        "courseName": "Türkçe",
+        "correctCount": 25,
+        "wrongCount": 3,
+        "blankCount": 2,
+        "net": 24.25
+      }
+    ],
+    "notes": "",
+    "createdAt": "2026-12-11T23:17:42.684Z",
+    "updatedAt": "2026-12-11T23:33:43.643Z"
+  }
+]

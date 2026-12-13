@@ -1,0 +1,179 @@
+[2026-12-10T00:22:00.155Z] GET /
+[2026-12-10T00:22:00.223Z] GET /favicon.ico
+[2026-12-10T14:29:34.018Z] GET /
+[2026-12-10T14:31:10.063Z] POST /api/tasks
+[2026-12-10T14:33:06.688Z] GET /api/tasks
+[2026-12-10T14:34:07.241Z] GET /api/tasks/1
+[2026-12-10T14:35:27.995Z] PUT /api/tasks/1
+[2026-12-10T14:36:46.986Z] DELETE /api/tasks/1
+[2026-12-10T14:51:46.409Z] GET /
+[2026-12-10T14:56:07.539Z] GET /
+[2026-12-10T14:58:41.759Z] POST /api/auth/register
+[2026-12-10T15:00:18.652Z] POST /api/auth/register
+[2026-12-10T15:07:23.507Z] POST /api/auth/register
+[2026-12-10T15:07:45.773Z] POST /api/auth/register
+[2026-12-10T15:08:15.545Z] POST /api/auth/register
+[2026-12-10T15:08:35.587Z] POST /api/auth/register
+[2026-12-10T17:13:01.101Z] GET /
+[2026-12-10T17:53:02.128Z] GET /
+[2026-12-10T18:30:12.785Z] GET /
+[2026-12-10T18:41:31.758Z] GET /
+[2026-12-10T18:57:35.907Z] POST /api/auth/register
+[2026-12-10T19:00:38.446Z] POST /api/auth/register
+[2026-12-10T19:05:33.415Z] GET /
+[2026-12-10T19:05:59.643Z] POST /api/auth/register
+[2026-12-10T19:09:30.776Z] POST /api/auth/register
+[2026-12-10T19:15:27.620Z] POST /api/curriculum/exams
+[2026-12-10T19:15:39.374Z] POST /api/curriculum/exams
+[2026-12-10T19:15:51.799Z] POST /api/curriculum/exams
+[2026-12-10T19:16:29.379Z] POST /api/curriculum/Exam
+[2026-12-11T14:29:38.395Z] GET /
+[2026-12-11T14:29:58.614Z] POST /api/curriculum/Exam
+[2026-12-11T14:31:57.283Z] POST /api/curriculum/Exam
+[2026-12-11T15:20:26.808Z] GET /
+[2026-12-11T15:28:04.802Z] GET /
+[2026-12-11T15:32:19.435Z] POST /api/curriculum/Exam
+[2026-12-11T15:33:36.492Z] POST /api/curriculum/exams/KPSS_LISANS/courses
+[2026-12-11T15:49:05.122Z] POST /api/curriculum/import
+[2026-12-11T16:00:13.930Z] GET /api/curriculum/exams/:examCode/courses/:courseId/topics
+[2026-12-11T16:02:56.408Z] POST /api/curriculum/import
+[2026-12-11T16:11:46.337Z] POST /api/curriculum/import
+[2026-12-11T16:15:01.728Z] GET /api/curriculum/exams/:examCode/courses/:courseId/topics
+[2026-12-11T16:15:04.593Z] GET /api/curriculum/exams/:examCode/courses/:courseId/topics
+[2026-12-11T16:18:42.466Z] POST /api/auth/register
+[2026-12-11T16:18:52.986Z] POST /api/auth/register
+[2026-12-11T16:20:48.657Z] POST /api/classrooms
+[2026-12-11T16:24:36.055Z] POST /api/classrooms/join
+[2026-12-11T16:25:00.627Z] POST /api/classrooms/join
+[2026-12-11T16:25:31.869Z] GET /api/classrooms?teacherId=8047
+[2026-12-11T16:32:14.540Z] POST /api/curriculum/students/mertyilmaz_/topics/kpss-mat-temel-matematik-ve-sayilar/status
+[2026-12-11T16:32:51.317Z] POST /api/curriculum/students/mertyilmaz_/topics/kpss-mat-problemler/status
+[2026-12-11T16:35:16.418Z] GET /api/curriculum/students/mertyilmaz_/topics/status
+[2026-12-11T21:43:30.442Z] GET /api/curriculum/students/mertyilmaz_/topics/status
+[2026-12-11T21:51:04.249Z] GET /api/curriculum/students/mertyilmaz_/topics/status
+[2026-12-11T21:54:20.526Z] POST /api/curriculum/students/mertyilmaz_/notes
+[2026-12-11T21:54:47.121Z] POST /api/curriculum/students/mertyilmaz_/notes
+[2026-12-11T21:54:55.107Z] POST /api/curriculum/students/mertyilmaz_/notes
+[2026-12-11T21:55:27.767Z] GET /api/curriculum/students/mertyilmaz_/notes
+[2026-12-11T22:42:24.124Z] POST /api/exam-results
+[2026-12-11T22:42:55.069Z] POST /api/exam-results
+[2026-12-11T22:46:21.610Z] POST /api/exam-results
+[2026-12-11T22:49:37.349Z] POST /api/exam-results
+[2026-12-11T22:52:08.301Z] GET /api/exam-results?studentId=%3CMERT_YILMAZ_ID%3E
+[2026-12-11T22:52:42.584Z] GET /api/exam-results?studentId=%3C9897%3E
+[2026-12-11T22:53:49.200Z] GET /api/exam-results?studentId=9897
+[2026-12-11T23:04:05.232Z] POST /api/exam-results
+[2026-12-11T23:04:17.728Z] POST /api/exam-results
+[2026-12-11T23:04:29.492Z] POST /api/exam-results
+[2026-12-11T23:04:41.581Z] POST /api/exam-results
+[2026-12-11T23:04:49.820Z] POST /api/exam-results
+[2026-12-11T23:05:38.289Z] GET /api/exam-results?studentId=8483&withSummary=true
+[2026-12-11T23:08:15.403Z] GET /api/exam-results?studentId=8483&withSummary=true
+[2026-12-11T23:08:19.785Z] GET /api/exam-results?studentId=8483&withSummary=true
+[2026-12-11T23:11:43.240Z] PUT /api/exam-results/1
+[2026-12-11T23:12:02.150Z] PUT /api/exam-results/2
+[2026-12-11T23:12:08.998Z] PUT /api/exam-results/3
+[2026-12-11T23:12:16.011Z] PUT /api/exam-results/4
+[2026-12-11T23:12:23.388Z] PUT /api/exam-results/5
+[2026-12-11T23:12:29.234Z] PUT /api/exam-results/6
+[2026-12-11T23:12:35.693Z] PUT /api/exam-results/7
+[2026-12-11T23:12:44.682Z] PUT /api/exam-results/8
+[2026-12-11T23:13:24.351Z] GET /api/exam-results?studentId=8483&withSummary=true
+[2026-12-11T23:16:43.649Z] POST /api/exam-results
+[2026-12-11T23:16:54.364Z] POST /api/exam-results
+[2026-12-11T23:17:01.887Z] POST /api/exam-results
+[2026-12-11T23:17:12.618Z] POST /api/exam-results
+[2026-12-11T23:17:19.867Z] POST /api/exam-results
+[2026-12-11T23:17:26.223Z] POST /api/exam-results
+[2026-12-11T23:17:32.922Z] POST /api/exam-results
+[2026-12-11T23:17:42.682Z] POST /api/exam-results
+[2026-12-11T23:18:13.112Z] GET /api/exam-results?studentId=9897&withSummary=true
+[2026-12-11T23:19:24.611Z] GET /api/exam-results?studentId=9897&withSummary=true
+[2026-12-11T23:22:19.942Z] GET /api/exam-results?studentId=9897&withSummary=true
+[2026-12-11T23:27:03.513Z] GET /api/exam-results?teacherId=8047&classId=2605&courseName=Genel&sort=net&order=desc
+[2026-12-11T23:28:04.486Z] GET /api/exam-results?teacherId=8047&classId=2605&withSummary=true
+[2026-12-11T23:29:10.357Z] GET /api/curriculum/students/mertyilmaz_/topics/status
+[2026-12-11T23:32:58.620Z] PUT /api/exam-results/:1
+[2026-12-11T23:33:19.600Z] PUT /api/exam-results/1
+[2026-12-11T23:33:26.200Z] PUT /api/exam-results/2
+[2026-12-11T23:33:28.981Z] PUT /api/exam-results/3
+[2026-12-11T23:33:31.883Z] PUT /api/exam-results/4
+[2026-12-11T23:33:34.359Z] PUT /api/exam-results/5
+[2026-12-11T23:33:38.281Z] PUT /api/exam-results/6
+[2026-12-11T23:33:41.067Z] PUT /api/exam-results/7
+[2026-12-11T23:33:43.642Z] PUT /api/exam-results/8
+[2026-12-11T23:33:48.865Z] GET /api/exam-results?teacherId=8047&classId=2605&withSummary=true
+[2026-12-11T23:36:38.529Z] POST /api/assignments
+[2026-12-11T23:37:28.630Z] POST /api/assignments/bulk-class
+[2026-12-11T23:47:56.001Z] GET /api/assignments?classId=2605
+[2026-12-11T23:53:51.532Z] GET /api/assignments?studentId=8483
+[2026-12-11T23:54:01.965Z] GET /api/assignments?studentId=9897
+[2026-12-11T23:56:12.422Z] PUT /api/assignments/3
+[2026-12-12T00:05:00.173Z] DELETE /api/assignments/3
+[2026-12-12T02:14:27.055Z] POST /api/assignments/3/submit
+[2026-12-12T02:15:04.027Z] GET /api/assignments?studentId=9897
+[2026-12-12T02:15:14.543Z] GET /api/assignments?studentId=8382
+[2026-12-12T02:15:32.358Z] GET /api/assignments?studentId=8483
+[2026-12-12T02:16:04.185Z] POST /api/assignments/1/submit
+[2026-12-12T02:17:07.564Z] PUT /api/assignments/1/review
+[2026-12-12T02:17:36.038Z] GET /api/assignments?studentId=8483&filter=completed
+[2026-12-12T02:17:56.961Z] GET /api/assignments/submissions?teacherId=8047&classId=2605
+[2026-12-12T14:30:25.968Z] GET /api/curriculum/students/mertyilmaz_/topics/status
+[2026-12-12T14:40:22.714Z] GET /
+[2026-12-12T14:42:41.538Z] GET /
+[12.12.2026 17:46:25 TR | 2026-12-12T14:46:25.083Z] GET /
+[12.12.2026 17:56:58 TR | 2026-12-12T14:56:58.874Z] POST /api/auth/register
+[12.12.2026 17:57:59 TR | 2026-12-12T14:57:59.117Z] POST /api/auth/register
+[12.12.2026 17:58:57 TR | 2026-12-12T14:58:57.345Z] POST /api/auth/register
+[12.12.2026 18:00:01 TR | 2026-12-12T15:00:01.633Z] POST /api/auth/register
+[12.12.2026 18:00:32 TR | 2026-12-12T15:00:32.710Z] POST /api/auth/register
+[12.12.2026 18:00:40 TR | 2026-12-12T15:00:40.988Z] POST /api/auth/register
+[12.12.2026 18:03:06 TR | 2026-12-12T15:03:06.294Z] POST /api/auth/register
+[12.12.2026 18:04:43 TR | 2026-12-12T15:04:43.788Z] POST /api/auth/register
+[12.12.2026 18:05:30 TR | 2026-12-12T15:05:30.289Z] POST /api/auth/register
+[12.12.2026 18:05:53 TR | 2026-12-12T15:05:53.795Z] POST /api/auth/register
+[12.12.2026 18:09:01 TR | 2026-12-12T15:09:01.644Z] PUT /api/auth/users/2961
+[12.12.2026 18:09:08 TR | 2026-12-12T15:09:08.443Z] PUT /api/auth/users/:2961
+[12.12.2026 18:09:43 TR | 2026-12-12T15:09:43.803Z] PUT /api/auth/users/2961
+[12.12.2026 18:12:52 TR | 2026-12-12T15:12:52.111Z] PUT /api/auth/users/2961
+[12.12.2026 18:15:00 TR | 2026-12-12T15:15:00.629Z] POST /api/auth/login
+[12.12.2026 18:15:48 TR | 2026-12-12T15:15:48.674Z] POST /api/auth/login
+[12.12.2026 18:16:22 TR | 2026-12-12T15:16:22.465Z] POST /api/auth/login
+[12.12.2026 18:16:43 TR | 2026-12-12T15:16:43.563Z] POST /api/auth/login
+[12.12.2026 18:17:35 TR | 2026-12-12T15:17:35.902Z] POST /api/auth/login
+[12.12.2026 18:18:16 TR | 2026-12-12T15:18:16.829Z] POST /api/auth/login
+[12.12.2026 18:51:12 TR | 2026-12-12T15:51:12.786Z] POST /api/classrooms/join
+[12.12.2026 18:51:46 TR | 2026-12-12T15:51:46.237Z] POST /api/classrooms/join
+[12.12.2026 18:52:11 TR | 2026-12-12T15:52:11.377Z] POST /api/classrooms/join
+[12.12.2026 18:54:51 TR | 2026-12-12T15:54:51.226Z] GET /api/assignments?classId=2605
+[12.12.2026 19:19:34 TR | 2026-12-12T16:19:34.932Z] POST /api/classrooms/2605/students
+[12.12.2026 19:20:50 TR | 2026-12-12T16:20:50.551Z] POST /api/assignments
+[12.12.2026 19:22:19 TR | 2026-12-12T16:22:19.902Z] POST /api/assignments
+[12.12.2026 19:22:28 TR | 2026-12-12T16:22:28.517Z] POST /api/assignments
+[12.12.2026 19:23:29 TR | 2026-12-12T16:23:29.772Z] POST /api/assignments/5
+[12.12.2026 19:23:45 TR | 2026-12-12T16:23:45.918Z] POST /api/assignments/5/submit
+[12.12.2026 19:24:29 TR | 2026-12-12T16:24:29.686Z] PUT /api/assignments/5
+[12.12.2026 19:25:34 TR | 2026-12-12T16:25:34.130Z] PUT /api/assignments/5
+[12.12.2026 19:27:05 TR | 2026-12-12T16:27:05.878Z] PUT /api/assignments/5
+[12.12.2026 19:27:12 TR | 2026-12-12T16:27:12.304Z] PUT /api/assignments/5
+[12.12.2026 19:28:14 TR | 2026-12-12T16:28:14.144Z] PUT /api/assignments/5
+[12.12.2026 19:28:53 TR | 2026-12-12T16:28:53.999Z] PUT /api/assignments/5
+[12.12.2026 19:29:07 TR | 2026-12-12T16:29:07.406Z] PUT /api/assignments/5
+[12.12.2026 19:30:13 TR | 2026-12-12T16:30:13.981Z] PUT /api/assignments/5
+[12.12.2026 19:31:25 TR | 2026-12-12T16:31:25.791Z] GET /api/assignments?studentId=4451
+[13.12.2026 03:38:45 TR | 2026-12-13T00:38:45.372Z] GET /api/classrooms/2605/students-progress?teacherId=8047
+[13.12.2026 03:40:34 TR | 2026-12-13T00:40:34.193Z] GET /api/reports/teacher/8047
+[13.12.2026 03:42:14 TR | 2026-12-13T00:42:14.043Z] GET /api/tasks?assignee=8483&subject=Matematik
+[13.12.2026 03:42:41 TR | 2026-12-13T00:42:41.349Z] GET /api/assignments?studentId=4451&status=assigned&sort=dueDate&order=asc
+[13.12.2026 03:49:46 TR | 2026-12-13T00:49:46.976Z] GET /api/exam-results?studentId=9897&sort=net&order=desc
+[13.12.2026 03:50:52 TR | 2026-12-13T00:50:52.674Z] GET /api/exam-results?studentId=9897&courseName=genel&sort=net&order=desc
+[13.12.2026 03:57:33 TR | 2026-12-13T00:57:33.156Z] GET /api/exam-results/1
+[13.12.2026 04:03:05 TR | 2026-12-13T01:03:05.608Z] DELETE /api/exam-results/1
+[13.12.2026 04:06:49 TR | 2026-12-13T01:06:49.490Z] GET /api/assignments/4
+[13.12.2026 04:07:35 TR | 2026-12-13T01:07:35.804Z] PUT /api/assignments/4
+[13.12.2026 04:08:07 TR | 2026-12-13T01:08:07.458Z] PUT /api/assignments/4
+[13.12.2026 04:09:30 TR | 2026-12-13T01:09:30.612Z] DELETE /api/assignments/4?teacherId=8047
+[13.12.2026 04:10:02 TR | 2026-12-13T01:10:02.880Z] GET /api/assignments/4
+[13.12.2026 17:39:44 TR | 2026-12-13T14:39:44.199Z] GET /api/users?
+[13.12.2026 17:39:47 TR | 2026-12-13T14:39:47.607Z] GET /api/users
+[13.12.2026 17:39:54 TR | 2026-12-13T14:39:54.757Z] GET /api/student

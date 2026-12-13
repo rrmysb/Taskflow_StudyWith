@@ -1,0 +1,109 @@
+{
+  "exams": [
+    {
+      "code": "KPSS_LISANS",
+      "name": "KPSS Lisans",
+      "examDate": "2027-09-12T07:15:00.000Z",
+      "courses": [
+        {
+          "id": "kpss-lisans-mat",
+          "name": "Matematik",
+          "topics": [
+            {
+              "id": "kpss-mat-temel-matematik-ve-sayilar",
+              "title": "Temel Matematik ve Sayılar",
+              "subtopics": [
+                "Temel Kavramlar: Tek-çift sayılar, asal sayılar, pozitif-negatif sayılar, ardışık sayılar, faktöriyel.",
+                "Sayı Basamakları ve Çözümleme",
+                "Bölme ve Bölünebilme Kuralları, Asal Çarpanlara Ayırma, EBOB - EKOK",
+                "Rasyonel Sayılar ve Ondalık Sayılar",
+                "Basit Eşitsizlikler ve Sıralama",
+                "Mutlak Değer",
+                "Üslü Sayılar",
+                "Köklü Sayılar",
+                "Çarpanlara Ayırma ve Özdeşlikler",
+                "Oran - Orantı",
+                "Denklem Çözme (1. ve 2. dereceden denklemler)"
+              ]
+            },
+            {
+              "id": "kpss-mat-problemler",
+              "title": "Problemler",
+              "subtopics": [
+                "Sayı ve Kesir Problemleri",
+                "Yaş Problemleri",
+                "Yüzde, Kâr-Zarar ve Faiz Problemleri",
+                "Karışım Problemleri",
+                "İşçi ve Havuz Problemleri",
+                "Hareket (Hız) Problemleri"
+              ]
+            },
+            {
+              "id": "kpss-mat-cebir-mantik-ve-sayisal-akil-yurutme",
+              "title": "Cebir, Mantık ve Sayısal Akıl Yürütme",
+              "subtopics": [
+                "Kümeler ve Kartezyen Çarpım",
+                "Fonksiyonlar",
+                "İşlem ve Modüler Aritmetik",
+                "Permütasyon, Kombinasyon ve Olasılık",
+                "Sayısal Mantık / Sayısal Akıl Yürütme (şekil/desen kurguları, sayı dizileri, mantıksal çıkarım)",
+                "Tablo ve Grafik Yorumlama"
+              ]
+            },
+            {
+              "id": "kpss-mat-geometri",
+              "title": "Geometri",
+              "subtopics": [
+                "Doğruda ve Üçgende Açılar",
+                "Üçgenler (açı-kenar bağıntıları, benzerlik, alan)",
+                "Çokgenler ve Dörtgenler (paralelkenar, eşkenar dörtgen, dikdörtgen, kare, yamuk)",
+                "Çember ve Daire",
+                "Analitik Geometri",
+                "Katı Cisimler"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "studentData": {
+    "mertyilmaz_": {
+      "topicStatus": {
+        "kpss-mat-temel-matematik-ve-sayilar": "completed",
+        "kpss-mat-problemler": "review"
+      },
+      "questions": [],
+      "tips": [],
+      "notes": [
+        {
+          "id": 1797026060529,
+          "topicId": "kpss-mat-temel-matematik-ve-sayilar",
+          "title": "Rakam Tanımı",
+          "content": "Sayıları yazmak için kullanılan sembollerdir. Onluk sayı sisteminde 0, 1, 2, 3, 4, 5, 6, 7, 8 ve 9 olmak üzere 10 tane rakam vardır.",
+          "imageUrl": "",
+          "createdAt": "2026-12-11T21:54:20.529Z",
+          "updatedAt": "2026-12-11T21:54:20.529Z"
+        },
+        {
+          "id": 1797026087124,
+          "topicId": "kpss-mat-temel-matematik-ve-sayilar",
+          "title": "Doğal Sayı Tanımı",
+          "content": "0'dan başlayarak sonsuza kadar birer birer artan sayma sayıları ve sıfırın oluşturduğu kümedir: N = {0, 1, 2, 3, 4, ...}.",
+          "imageUrl": "",
+          "createdAt": "2026-12-11T21:54:47.124Z",
+          "updatedAt": "2026-12-11T21:54:47.124Z"
+        },
+        {
+          "id": 1797026095112,
+          "topicId": "kpss-mat-temel-matematik-ve-sayilar",
+          "title": "Asal Sayı Tanımı",
+          "content": "1'den büyük ve yalnızca 1 ile kendisine tam bölünebilen doğal sayılardır. En küçük asal sayı 2'dir ve 2 dışındaki tüm asal sayılar tektir.",
+          "imageUrl": "",
+          "createdAt": "2026-12-11T21:54:55.112Z",
+          "updatedAt": "2026-12-11T21:54:55.112Z"
+        }
+      ]
+    }
+  }
+}

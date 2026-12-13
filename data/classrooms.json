@@ -1,0 +1,15 @@
+[
+  {
+    "id": 2605,
+    "name": "KPSS Lisans Matematik Sınıfı",
+    "teacherId": "8047",
+    "studentIds": [
+      "8483",
+      "9897",
+      "4451"
+    ],
+    "classCode": "PV6AE8",
+    "createdAt": "2026-12-11T16:20:48.664Z",
+    "updatedAt": "2026-12-12T16:19:34.935Z"
+  }
+]

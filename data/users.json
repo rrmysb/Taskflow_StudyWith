@@ -1,0 +1,95 @@
+[
+  {
+    "id": 8047,
+    "firstName": "Selin",
+    "lastName": "Kaya",
+    "email": "selin.kaya@studywith.com",
+    "username": "selinkaya_",
+    "role": "teacher",
+    "passwordHash": "cb6dc566a690261307acb3dda0be1dec59f0eb6e58cfa84bbcc653287d0ad4d0dafd994ee13bb8e7a4f260b136a2c54d7956989fe15b8c011268836bd8bb9bed",
+    "passwordSalt": "d597ecb4570c6660e0a833e140c7fb54",
+    "resetCode": null,
+    "createdAt": "2026-12-10T19:05:59.645Z",
+    "branch": "Matematik",
+    "classes": [],
+    "bio": ""
+  },
+  {
+    "id": 9897,
+    "firstName": "Mert",
+    "lastName": "Yilmaz",
+    "email": "mert.yilmaz@studywith.com",
+    "username": "mertyilmaz_",
+    "role": "student",
+    "passwordHash": "56b3b5089e790aaeea993e2696a1fbd9a776613216a37a750e6e8aabaa251c7b9fa99457e1a0f797c9b624461cdc2b23acb59f55a77dd1f4f4b04db1a7c47c45",
+    "passwordSalt": "16debeec2c95c58b32c92ed139bea32c",
+    "resetCode": null,
+    "createdAt": "2026-12-11T16:18:42.471Z",
+    "activeExam": "KPSS_LISANS",
+    "exams": [
+      "KPSS_LISANS"
+    ],
+    "groupId": null,
+    "avatarUrl": "",
+    "shareWithTeacher": true,
+    "points": 0
+  },
+  {
+    "id": 8483,
+    "firstName": "Zeynep",
+    "lastName": "Demir",
+    "email": "zeynep.demir@studywith.com",
+    "username": "zeynepdemir_",
+    "role": "student",
+    "passwordHash": "bf128c30541bc5930b9856a1db167d819738d355a6e654291b11232cb7e4613d14526a64a05888b2f57b5114452f28eefd41d7ab18c9d888d5dc48233fab3c30",
+    "passwordSalt": "06941f0bc6de7573593856802e5a55cf",
+    "resetCode": null,
+    "createdAt": "2026-12-11T16:18:52.990Z",
+    "activeExam": "KPSS_LISANS",
+    "exams": [
+      "KPSS_LISANS"
+    ],
+    "groupId": null,
+    "avatarUrl": "",
+    "shareWithTeacher": true,
+    "points": 0
+  },
+  {
+    "id": 4451,
+    "firstName": "Rumeysa",
+    "lastName": "baltacı",
+    "email": "rumeysabaltaci@studywith.com",
+    "username": "rumeysa_",
+    "role": "student",
+    "passwordHash": "e3432628a598556aac42a0a5996831c4c9c5e5201814b2c7420a5385f428d6a1e058dca6833c7a3f2e4105282236dc318a861cc9680fa2edd1e546fea6af08d3",
+    "passwordSalt": "35dd8f22b5b5c23557f36286c78ac9ec",
+    "resetCode": null,
+    "createdAt": "2026-12-12T14:56:58.883Z",
+    "activeExam": "KPSS_LISANS",
+    "exams": [
+      "KPSS_LISANS"
+    ],
+    "groupId": null,
+    "avatarUrl": "",
+    "shareWithTeacher": true,
+    "points": 0
+  },
+  {
+    "id": 2961,
+    "firstName": "rumeysa",
+    "lastName": "kalkan",
+    "email": "rumeysakalkan@studywith.com",
+    "username": "rumeysakalkan_",
+    "role": "student",
+    "passwordHash": "69e940c509743aa7dc7fa295ed591e194025beb6526109c20e62a080982a83eeab4606286b0c3a28290131e25315b11441396e540f93e303963acbf33fb7e722",
+    "passwordSalt": "3044b5ea3885bf0894c1264ea2f963b4",
+    "resetCode": null,
+    "createdAt": "2026-12-12T15:05:30.292Z",
+    "activeExam": "KPSS_LISANS",
+    "exams": [],
+    "groupId": null,
+    "avatarUrl": "",
+    "shareWithTeacher": true,
+    "points": 0
+  }
+]
