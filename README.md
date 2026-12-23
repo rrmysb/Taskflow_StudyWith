@@ -28,7 +28,7 @@ Bu bölüm, projenin sıfırdan bilgisayara indirilip bağımlılıklarının ku
 Terminali açın ve projeyi indirmek istediğiniz dizine geçerek aşağıdaki komutu çalıştırın:
 
 ```bash
-git clone [https://github.com/rrmysb/Taskflow_StudyWith.git](https://github.com/rrmysb/Taskflow_StudyWith.git)
+git clone https://github.com/rrmysb/Taskflow_StudyWith.git
 cd Taskflow_StudyWith
 ```
 
